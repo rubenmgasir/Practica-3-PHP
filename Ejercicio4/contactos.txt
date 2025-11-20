@@ -1,0 +1,4 @@
+Luis;Redes;912334455;C/ Sol 22;Disponible
+Carlos;Soporte;945667788;C/ Norte 101;En turno
+Ana;Ciberseguridad;603998877;C/ Sur 45;Revisado
+Elena;DevOps;722554433;Pza/ Centro 3;Pendiente

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ejercicio 3 - Rubén</title>
+    <style>
+        .contenedor {
+            border: 2px solid #000;
+            padding: 18px;
+            width: 900px;
+            box-sizing: border-box;
+        }
+
+        .titulo {
+            font-weight: 700;
+            font-size: 20px;
+            margin-bottom: 12px;
+        }
+
+        .form-grid {
+            display: grid;
+            grid-template-columns: 1fr 320px;
+            column-gap: 18px;
+            align-items: start;
+        }
+
+        .left {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .fila {
+            display: flex;
+            align-items: center;
+        }
+
+        .etiqueta {
+            display: inline-block;
+            width: 180px;
+            min-width: 140px;
+            line-height: 1.2;
+            vertical-align: top;
+            margin-right: 8px;
+        }
+
+        input[type="text"] {
+            width: 220px;
+            padding: 4px 6px;
+            box-sizing: border-box;
+            height: 26px;
+        }
+
+        .telefono-line {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .right {
+            padding-left: 6px;
+            box-sizing: border-box;
+        }
+
+        fieldset {
+            border: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        legend {
+            font-weight: 600;
+            margin-bottom: 6px;
+        }
+
+        .radios {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px 24px;
+            align-items: start;
+        }
+
+        label.inline {
+            white-space: nowrap;
+        }
+
+        select {
+            padding: 4px 6px;
+            height: 30px;
+            font-size: 15px;
+            width: 240px;
+            box-sizing: border-box;
+        }
+
+        .acciones {
+            margin-top: 14px;
+        }
+
+        input[type="submit"] {
+            padding: 6px 12px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="contenedor">
+        <div class="titulo">DATOS DEL ALUMNO:</div>
+
+        <form action="alumno.php" method="post">
+            <div class="form-grid">
+                <div class="left">
+                    <div class="fila">
+                        <span class="etiqueta">Introduzca su<br>nombre:</span>
+                        <input type="text" name="nombre">
+                    </div>
+
+                    <div class="fila">
+                        <span class="etiqueta">Introduzca su<br>telefono:</span>
+                        <div class="telefono-line">
+                            <input type="text" name="telefono">
+                            <label class="inline">
+                                <input type="checkbox" name="matriculado" value="matriculado"> Matriculado
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="fila">
+                        <span class="etiqueta">Mostrar datos:</span>
+                        <select name="mostrar">
+                            <option value="pantalla">Por Pantalla</option>
+                            <option value="archivo">En Archivo datos.txt</option>
+                        </select>
+                    </div>
+
+                    <div class="acciones">
+                        <input type="submit" value="Enviar datos">
+                    </div>
+                </div>
+
+                <div class="right">
+                    <fieldset>
+                        <legend>Enseñanza:</legend>
+                        <div class="radios">
+                            <label class="inline"><input type="radio" name="ensenanza" value="secundaria">
+                                Secundaria</label>
+                            <label class="inline"><input type="radio" name="ensenanza" value="bachillerato">
+                                Bachillerato</label>
+                            <label class="inline"><input type="radio" name="ensenanza" value="ciclo medio"> Ciclo
+                                Medio</label>
+                            <label class="inline"><input type="radio" name="ensenanza" value="ciclo superior"> Ciclo
+                                Superior</label>
+                        </div>
+                    </fieldset>
+                </div>
+            </div>
+        </form>
+    </div>
+
+</body>
+
+</html>
